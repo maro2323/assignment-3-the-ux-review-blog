@@ -121,4 +121,7 @@
         margin-right: 32px;
     }
 
+    .copyright-section .copyrights {
+        flex-direction: row;
+    }
 }

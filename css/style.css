@@ -1046,9 +1046,12 @@ body {
     margin-bottom: 11px;
 }
 
+.footer-legal {
+    gap: 28px;
+}
+
 .footer-legal a {
     transition-duration: .15s;
-    margin-right: 28px;
     text-decoration: none;
     color: inherit;
 }
