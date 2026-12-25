@@ -1,0 +1,124 @@
+@media (min-width: 640px) {
+    .review-data span {
+        width: 50%;
+    }
+
+    .main-article-section .header .section-label {
+        display: inline-block;
+    }
+}
+
+@media (min-width: 768px) {
+    .main-footer-section .footer-categories-container {
+        width: 25%;
+    }
+
+    .main-footer-section .newsletter-section {
+        width: 75%;
+    }
+}
+
+@media (min-width: 1024px) {
+    .hero-container {
+        flex-wrap: nowrap;
+    }
+
+    .hero-container .hero-text {
+        width: 50%;
+        margin-right: 64px;
+        margin-bottom: 0;
+    }
+
+    .hero-container .position-relative.width-full {
+        width: 50%;
+    }
+
+    .hero-container .main-image-frame {
+        rotate: 2deg;
+    }
+
+    .latest-articles-container {
+        flex-direction: row;
+    }
+
+    .latest-articles-container .main-article-section {
+        width: 66.67%;
+        margin-right: 32px;
+    }
+
+    .latest-articles-container .side-article-section {
+        width: 33.33%;
+    }
+
+    .article-card .article-card-content {
+        flex-direction: row;
+    }
+
+    .author-card {
+        width: 50%;
+    }
+
+    .author-card-yellow,
+    .author-card-pink {
+        width: calc(50% - 32px);
+        margin-right: 32px;
+    }
+
+    .main-community-section {
+        flex-direction: row;
+    }
+
+    .community-pitch {
+        width: calc(50% - 64px);
+        margin-bottom: 0;
+        margin-right: 64px;
+    }
+
+    .community-reviews {
+        width: 50%;
+    }
+
+    .main-footer-section .footer-header {
+        width: 40%;
+        padding-right: 30px;
+    }
+
+    .main-footer-section .footer-categories-container {
+        width: 20%;
+    }
+
+    .main-footer-section .newsletter-section {
+        width: 40%;
+    }
+}
+
+@media (min-width: 1280px) {
+    .hidden {
+        display: block;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .review-data {
+        justify-content: space-between;
+    }
+
+    .review-data span {
+        /* width: 25%; */
+        flex-basis: content;
+    }
+
+    .author-card-pink {
+        width: 33.33%;
+        margin-right: 0;
+    }
+
+    .author-card-yellow,
+    .author-card-green {
+        width: calc(33.33% - 32px);
+        margin-right: 32px;
+    }
+
+}
